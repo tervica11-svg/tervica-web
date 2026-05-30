@@ -1,0 +1,106 @@
+{
+  "nav": {
+    "system": "システム",
+    "objektanalyse": "物件分析",
+    "wissenschaft": "科学",
+    "produkte": "製品",
+    "partner": "パートナー",
+    "unternehmen": "会社概要",
+    "navigator": "ナビゲーターを起動"
+  },
+  "hero": {
+    "eyebrow": "エネルギー · 情報 · 調和",
+    "title": "あなたの空間に自然な均衡を",
+    "subtitle": "Tervicaは製品ではありません。環境の自然な均衡を回復するための統合的なシステムです — 精密で、科学的根拠があり、永続的です。",
+    "cta_primary": "物件分析を開始",
+    "cta_secondary": "システムを理解する"
+  },
+  "system": {
+    "eyebrow": "調和システム",
+    "title": "保護ではなく。回復。",
+    "text": "Tervicaジェネレーターは人工的なフィールドを生成しません。それらはあなたの環境にかつての姿を思い出させます：自然な均衡の場所。これが根本的な違いです。",
+    "pillars": [
+      { "title": "分析", "desc": "物件内のすべての負荷源の特定" },
+      { "title": "較正", "desc": "各負荷源に適したジェネレーターの精密な選択" },
+      { "title": "調和", "desc": "自然な均衡の永続的な回復" },
+      { "title": "サポート", "desc": "継続的な支援と最適化" }
+    ]
+  },
+  "objektanalyse": {
+    "eyebrow": "物件分析",
+    "title": "あなたの生活環境の負荷は？",
+    "subtitle": "3分間で個別の推奨事項を受け取ります — 無料、義務なし。",
+    "cta": "分析を開始",
+    "steps": {
+      "building": "物件",
+      "stressors": "負荷源",
+      "symptoms": "体調",
+      "result": "推奨"
+    }
+  },
+  "navigator": {
+    "title": "TERVICA ナビゲーター",
+    "greeting": "こんにちは。私はTERVICAナビゲーターです。あなたの個別の状況に最適な調和ソリューションを見つけるお手伝いをします。",
+    "placeholder": "あなたの状況を説明してください..."
+  },
+  "stressors": {
+    "eyebrow": "環境負荷",
+    "title": "均衡を乱すもの",
+    "items": [
+      { "title": "電磁波", "desc": "WiFi、5G、携帯電話、家電製品 — 24時間、見えない形で" },
+      { "title": "地殻病理帯", "desc": "地下水脈、地殻断層、ハルトマングリッド" },
+      { "title": "技術放射線", "desc": "電気設備、インバーター、太陽光発電、電力メーター" },
+      { "title": "近隣負荷", "desc": "携帯電話基地局、高圧送電線、工業施設" }
+    ]
+  },
+  "wissenschaft": {
+    "eyebrow": "科学的根拠",
+    "title": "独立して確認済み",
+    "subtitle": "ドイツ、フランス、ロシア、スイスの独立した科学者によって文書化された30年以上の研究。",
+    "cta": "研究データベースへ",
+    "stats": [
+      { "value": "30+", "label": "年の研究" },
+      { "value": "12", "label": "独立した研究" },
+      { "value": "3", "label": "ノーベル賞受賞者の引用" },
+      { "value": "990km", "label": "証明された効果距離" }
+    ]
+  },
+  "produkte": {
+    "eyebrow": "Torveonエコシステム",
+    "title": "すべてのシステムに解決策を",
+    "subtitle": "スマートフォンから建物全体まで — 各負荷源に精密に対応。",
+    "categories": [
+      { "slug": "personal", "title": "個人用 · モバイル", "desc": "Power, Orb, Star, R-Flex" },
+      { "slug": "home", "title": "住宅 · アパート", "desc": "Terra, Menhir, X-Flex, L-Flex" },
+      { "slug": "water", "title": "水 · エネルギー", "desc": "Flow, M-Flex" },
+      { "slug": "mobile", "title": "モバイル", "desc": "Motion, S-Flex" }
+    ],
+    "cta": "全製品"
+  },
+  "erfahrungen": {
+    "eyebrow": "お客様の声",
+    "title": "お客様の体験談"
+  },
+  "partner": {
+    "eyebrow": "パートナープログラム",
+    "title": "構築。販売ではなく。",
+    "text": "Tervicaパートナープログラムは従来のアフィリエイトシステムではありません。技術を信じ、持続可能な収入源を構築したい人々のための体系的な開発プログラムです。",
+    "tiers": [
+      { "name": "スターター", "commission": "10%", "desc": "エントリーレベル" },
+      { "name": "シルバー", "commission": "13%", "desc": "5件の紹介から" },
+      { "name": "ゴールド", "commission": "16%", "desc": "20件の紹介から" },
+      { "name": "ダイヤモンド", "commission": "20%", "desc": "50件の紹介から" }
+    ],
+    "cta": "パートナーになる"
+  },
+  "footer": {
+    "tagline": "エネルギー · 情報 · 調和",
+    "system": "システム",
+    "links_system": ["調和システム", "物件分析", "TERVICAナビゲーター"],
+    "links_wissen": ["科学的根拠", "研究データベース", "FAQ"],
+    "links_produkte": ["全製品", "ステッカーシリーズ", "ルームジェネレーター"],
+    "links_partner": ["パートナーになる", "パートナーログイン", "プログラムについて"],
+    "legal": "© 2025 Tervica. All rights reserved.",
+    "disclaimer": "Tervica製品は医療機器ではありません。情報は医療アドバイスの代替ではありません。"
+  }
+}

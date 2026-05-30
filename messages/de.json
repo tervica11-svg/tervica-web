@@ -1,0 +1,106 @@
+{
+  "nav": {
+    "system": "Das System",
+    "objektanalyse": "Objektanalyse",
+    "wissenschaft": "Wissenschaft",
+    "produkte": "Produkte",
+    "partner": "Partner",
+    "unternehmen": "Über uns",
+    "navigator": "Navigator starten"
+  },
+  "hero": {
+    "eyebrow": "Energie · Information · Harmonie",
+    "title": "Ihr Lebensraum im Gleichgewicht",
+    "subtitle": "Tervica ist kein Produkt. Es ist ein ganzheitliches System zur Wiederherstellung des natürlichen Gleichgewichts in Ihrer Umgebung — präzise, wissenschaftlich fundiert, dauerhaft.",
+    "cta_primary": "Objektanalyse starten",
+    "cta_secondary": "Das System verstehen"
+  },
+  "system": {
+    "eyebrow": "Das Harmonisierungssystem",
+    "title": "Nicht schützen. Wiederherstellen.",
+    "text": "Tervica-Generatoren erzeugen keine künstlichen Felder. Sie erinnern Ihre Umgebung daran, was sie war: ein Ort des natürlichen Gleichgewichts. Das ist der fundamentale Unterschied.",
+    "pillars": [
+      { "title": "Analyse", "desc": "Identifikation aller Belastungsquellen in Ihrem Objekt" },
+      { "title": "Kalibrierung", "desc": "Präzise Auswahl des richtigen Generators für jede Quelle" },
+      { "title": "Harmonisierung", "desc": "Dauerhafte Wiederherstellung des natürlichen Gleichgewichts" },
+      { "title": "Begleitung", "desc": "Kontinuierliche Unterstützung und Optimierung" }
+    ]
+  },
+  "objektanalyse": {
+    "eyebrow": "Objektanalyse",
+    "title": "Wie belastend ist Ihr Leben?",
+    "subtitle": "Erhalten Sie in 3 Minuten eine individuelle Empfehlung — kostenlos und unverbindlich.",
+    "cta": "Analyse starten",
+    "steps": {
+      "building": "Objekt",
+      "stressors": "Belastungen",
+      "symptoms": "Wohlbefinden",
+      "result": "Empfehlung"
+    }
+  },
+  "navigator": {
+    "title": "TERVICA Navigator",
+    "greeting": "Guten Tag. Ich bin der TERVICA Navigator. Ich helfe Ihnen, die optimale Harmonisierungslösung für Ihre individuelle Situation zu finden.",
+    "placeholder": "Beschreiben Sie Ihre Situation..."
+  },
+  "stressors": {
+    "eyebrow": "Umweltbelastungen",
+    "title": "Was das Gleichgewicht stört",
+    "items": [
+      { "title": "Elektromagnetische Felder", "desc": "WLAN, 5G, Mobilfunk, Haushaltsgeräte — rund um die Uhr, unsichtbar" },
+      { "title": "Geopathogene Zonen", "desc": "Wasseradern, Erdverwerfungen, Hartmann-Gitter unter Ihrem Haus" },
+      { "title": "Technogene Strahlung", "desc": "Elektroanlagen, Wechselrichter, Photovoltaik, Stromzähler" },
+      { "title": "Nachbarschaftsbelastung", "desc": "Mobilfunkmasten, Hochspannungsleitungen, Industrieanlagen" }
+    ]
+  },
+  "wissenschaft": {
+    "eyebrow": "Wissenschaftliche Grundlage",
+    "title": "Unabhängig bestätigt",
+    "subtitle": "Über 30 Jahre Forschung, dokumentiert von unabhängigen Wissenschaftlern aus Deutschland, Frankreich, Russland und der Schweiz.",
+    "cta": "Zur Forschungsdatenbank",
+    "stats": [
+      { "value": "30+", "label": "Jahre Forschung" },
+      { "value": "12", "label": "Unabhängige Studien" },
+      { "value": "3", "label": "Nobelpreisträger-Zitate" },
+      { "value": "990km", "label": "Nachgewiesene Wirkweite" }
+    ]
+  },
+  "produkte": {
+    "eyebrow": "Das Torveon-Ökosystem",
+    "title": "Jedes System hat seine Lösung",
+    "subtitle": "Vom Smartphone bis zum gesamten Gebäude — präzise abgestimmt auf jede Belastungsquelle.",
+    "categories": [
+      { "slug": "personal", "title": "Persönlich · Unterwegs", "desc": "Power, Orb, Star, R-Flex" },
+      { "slug": "home", "title": "Haus & Wohnung", "desc": "Terra, Menhir, X-Flex, L-Flex" },
+      { "slug": "water", "title": "Wasser & Energie", "desc": "Flow, M-Flex" },
+      { "slug": "mobile", "title": "Unterwegs", "desc": "Motion, S-Flex" }
+    ],
+    "cta": "Alle Produkte"
+  },
+  "erfahrungen": {
+    "eyebrow": "Erfahrungen",
+    "title": "Was unsere Kunden berichten"
+  },
+  "partner": {
+    "eyebrow": "Partnerprogramm",
+    "title": "Aufbau. Nicht Verkauf.",
+    "text": "Das Tervica-Partnerprogramm ist kein klassisches Affiliate-System. Es ist ein strukturiertes Aufbauprogramm für Menschen, die an die Technologie glauben und eine nachhaltige Einkommensquelle aufbauen möchten.",
+    "tiers": [
+      { "name": "Starter", "commission": "10%", "desc": "Einstieg" },
+      { "name": "Silver", "commission": "13%", "desc": "ab 5 Empfehlungen" },
+      { "name": "Gold", "commission": "16%", "desc": "ab 20 Empfehlungen" },
+      { "name": "Diamond", "commission": "20%", "desc": "ab 50 Empfehlungen" }
+    ],
+    "cta": "Partner werden"
+  },
+  "footer": {
+    "tagline": "Energie · Information · Harmonie",
+    "system": "Das System",
+    "links_system": ["Das Harmonisierungssystem", "Objektanalyse", "TERVICA Navigator"],
+    "links_wissen": ["Wissenschaftliche Grundlage", "Forschungsdatenbank", "FAQ"],
+    "links_produkte": ["Alle Produkte", "Sticker-Serie", "Raum-Generatoren"],
+    "links_partner": ["Partner werden", "Partner-Login", "Über das Programm"],
+    "legal": "© 2025 Tervica. Alle Rechte vorbehalten.",
+    "disclaimer": "Tervica-Produkte sind keine Medizinprodukte. Die Angaben ersetzen keine medizinische Beratung."
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "nav": {
+    "system": "The System",
+    "objektanalyse": "Object Analysis",
+    "wissenschaft": "Science",
+    "produkte": "Products",
+    "partner": "Partners",
+    "unternehmen": "About",
+    "navigator": "Start Navigator"
+  },
+  "hero": {
+    "eyebrow": "Energy · Information · Harmony",
+    "title": "Your Living Space in Balance",
+    "subtitle": "Tervica is not a product. It is a holistic system for restoring the natural balance of your environment — precise, scientifically grounded, permanent.",
+    "cta_primary": "Start Object Analysis",
+    "cta_secondary": "Understand the System"
+  },
+  "system": {
+    "eyebrow": "The Harmonisation System",
+    "title": "Not protection. Restoration.",
+    "text": "Tervica generators do not create artificial fields. They remind your environment of what it was: a place of natural balance. That is the fundamental difference.",
+    "pillars": [
+      { "title": "Analysis", "desc": "Identification of all stress sources in your property" },
+      { "title": "Calibration", "desc": "Precise selection of the right generator for each source" },
+      { "title": "Harmonisation", "desc": "Permanent restoration of natural balance" },
+      { "title": "Support", "desc": "Continuous assistance and optimisation" }
+    ]
+  },
+  "objektanalyse": {
+    "eyebrow": "Object Analysis",
+    "title": "How burdened is your life?",
+    "subtitle": "Receive an individual recommendation in 3 minutes — free and non-binding.",
+    "cta": "Start Analysis",
+    "steps": {
+      "building": "Property",
+      "stressors": "Stressors",
+      "symptoms": "Wellbeing",
+      "result": "Recommendation"
+    }
+  },
+  "navigator": {
+    "title": "TERVICA Navigator",
+    "greeting": "Good day. I am the TERVICA Navigator. I will help you find the optimal harmonisation solution for your individual situation.",
+    "placeholder": "Describe your situation..."
+  },
+  "stressors": {
+    "eyebrow": "Environmental Stressors",
+    "title": "What disrupts the balance",
+    "items": [
+      { "title": "Electromagnetic Fields", "desc": "WiFi, 5G, mobile networks, household appliances — around the clock, invisible" },
+      { "title": "Geopathic Zones", "desc": "Water veins, earth faults, Hartmann grid beneath your home" },
+      { "title": "Technogenic Radiation", "desc": "Electrical systems, inverters, photovoltaics, electricity meters" },
+      { "title": "Neighbourhood Stressors", "desc": "Mobile masts, high-voltage lines, industrial facilities" }
+    ]
+  },
+  "wissenschaft": {
+    "eyebrow": "Scientific Foundation",
+    "title": "Independently confirmed",
+    "subtitle": "Over 30 years of research, documented by independent scientists from Germany, France, Russia and Switzerland.",
+    "cta": "Research Database",
+    "stats": [
+      { "value": "30+", "label": "Years of Research" },
+      { "value": "12", "label": "Independent Studies" },
+      { "value": "3", "label": "Nobel Laureate Citations" },
+      { "value": "990km", "label": "Proven Effect Distance" }
+    ]
+  },
+  "produkte": {
+    "eyebrow": "The Torveon Ecosystem",
+    "title": "Every system has its solution",
+    "subtitle": "From smartphone to entire building — precisely matched to each stress source.",
+    "categories": [
+      { "slug": "personal", "title": "Personal · On the Go", "desc": "Power, Orb, Star, R-Flex" },
+      { "slug": "home", "title": "House & Apartment", "desc": "Terra, Menhir, X-Flex, L-Flex" },
+      { "slug": "water", "title": "Water & Energy", "desc": "Flow, M-Flex" },
+      { "slug": "mobile", "title": "Mobile", "desc": "Motion, S-Flex" }
+    ],
+    "cta": "All Products"
+  },
+  "erfahrungen": {
+    "eyebrow": "Experiences",
+    "title": "What our customers report"
+  },
+  "partner": {
+    "eyebrow": "Partner Programme",
+    "title": "Building. Not selling.",
+    "text": "The Tervica partner programme is not a classic affiliate system. It is a structured development programme for people who believe in the technology and want to build a sustainable income.",
+    "tiers": [
+      { "name": "Starter", "commission": "10%", "desc": "Entry level" },
+      { "name": "Silver", "commission": "13%", "desc": "from 5 referrals" },
+      { "name": "Gold", "commission": "16%", "desc": "from 20 referrals" },
+      { "name": "Diamond", "commission": "20%", "desc": "from 50 referrals" }
+    ],
+    "cta": "Become a Partner"
+  },
+  "footer": {
+    "tagline": "Energy · Information · Harmony",
+    "system": "The System",
+    "links_system": ["The Harmonisation System", "Object Analysis", "TERVICA Navigator"],
+    "links_wissen": ["Scientific Foundation", "Research Database", "FAQ"],
+    "links_produkte": ["All Products", "Sticker Series", "Room Generators"],
+    "links_partner": ["Become a Partner", "Partner Login", "About the Programme"],
+    "legal": "© 2025 Tervica. All rights reserved.",
+    "disclaimer": "Tervica products are not medical devices. The information does not replace medical advice."
+  }
+}

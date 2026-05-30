@@ -1,26 +1,73 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@theme {
+  --color-brand-black:      #0a0905;
+  --color-brand-dark:       #13100a;
+  --color-brand-brown:      #1e1810;
+  --color-brand-gold:       #c8a05a;
+  --color-brand-gold-light: #e8c878;
+  --color-brand-gold-dark:  #8a6830;
+  --color-brand-red:        #8b1a1a;
+  --color-brand-cream:      #f5f0e8;
+  --color-brand-muted:      #8a8070;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+html { scroll-behavior: smooth; }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 300;
+  background: #0a0905;
+  color: #f5f0e8;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: #c8a05a33;
+  color: #f5f0e8;
+}
+
+::-webkit-scrollbar { width: 2px; }
+::-webkit-scrollbar-track { background: #0a0905; }
+::-webkit-scrollbar-thumb { background: #8a6830; }
+
+/* Scroll reveal — CSS-based, no JS needed */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.95s cubic-bezier(.22,1,.36,1), transform 0.95s cubic-bezier(.22,1,.36,1);
+}
+.reveal.visible { opacity: 1; transform: none; }
+.d1 { transition-delay: .10s; }
+.d2 { transition-delay: .22s; }
+.d3 { transition-delay: .36s; }
+.d4 { transition-delay: .50s; }
+
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: none; }
+}
+
+@keyframes linePulse {
+  0%, 100% { opacity: .3; }
+  50%       { opacity: .85; }
+}
+
+/* ── Mobile responsive ── */
+@media (max-width: 768px) {
+  .mob-stack    { grid-template-columns: 1fr !important; flex-direction: column !important; }
+  .mob-2col     { grid-template-columns: 1fr 1fr !important; }
+  .mob-pad      { padding-left: 24px !important; padding-right: 24px !important; }
+  .mob-hide     { display: none !important; }
+  .mob-full     { width: 100% !important; max-width: 100% !important; }
+  .mob-center   { text-align: center !important; }
+  .mob-py-sm    { padding-top: 64px !important; padding-bottom: 64px !important; }
+}
+
+@media (max-width: 480px) {
+  .mob-2col     { grid-template-columns: 1fr !important; }
+  .mob-txt-sm h1, .mob-txt-sm h2 { font-size: clamp(1.8rem, 8vw, 2.8rem) !important; }
 }
